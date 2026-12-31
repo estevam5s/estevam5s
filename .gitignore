@@ -1,0 +1,6 @@
+
+# segredos
+.env
+.env.*
+!.env.example
+/.txt
